@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خدمات القاعات والمناسبات</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap');
+        
+        * {
+            font-family: 'Cairo', sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .service-card {
+            transition: all 0.3s ease;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        .floating-animation {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="gradient-bg text-white shadow-lg">
+        <div class="container mx-auto px-6 py-4">
+            <nav class="flex justify-between items-center">
+                <div class="text-2xl font-bold">🏛️ خدمات المناسبات والمنازل</div>
+                <div class="hidden md:flex space-x-reverse space-x-8">
+                    <a href="#home" class="hover:text-yellow-300 transition duration-300">الرئيسية</a>
+                    <a href="#services" class="hover:text-yellow-300 transition duration-300">خدماتنا</a>
+                    <a href="#portfolio" class="hover:text-yellow-300 transition duration-300">أعمالنا</a>
+                    <a href="#about" class="hover:text-yellow-300 transition duration-300">من نحن</a>
+                    <a href="#contact" class="hover:text-yellow-300 transition duration-300">تواصل معنا</a>
+                </div>
+                <button class="md:hidden text-white">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="gradient-bg text-white py-20">
+        <div class="container mx-auto px-6 text-center">
+            <div class="floating-animation">
+                <h1 class="text-5xl md:text-6xl font-bold mb-6">خدمات المناسبات والمنازل</h1>
+                <p class="text-xl md:text-2xl mb-8 opacity-90">نوفر لكم عاملات خدمة محترفات للمناسبات والمنازل</p>
+            </div>
+            <div class="flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0 md:space-x-reverse md:space-x-6">
+                <button onclick="scrollToServices()" class="bg-yellow-500 hover:bg-yellow-600 text-gray-900 font-bold py-4 px-8 rounded-full transition duration-300 transform hover:scale-105">
+                    اكتشف خدماتنا
+                </button>
+                <button onclick="scrollToContact()" class="border-2 border-white text-white hover:bg-white hover:text-gray-900 font-bold py-4 px-8 rounded-full transition duration-300">
+                    احجز الآن
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">خدماتنا المتميزة</h2>
+                <p class="text-xl text-gray-600">نقدم مجموعة شاملة من الخدمات لجعل مناسبتك لا تُنسى</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="service-card bg-white rounded-xl shadow-lg p-8 border border-gray-100">
+                    <div class="text-center mb-6">
+                        <div class="text-6xl mb-4">👥</div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">خدمة الضيوف</h3>
+                    </div>
+                    <p class="text-gray-600 mb-6 leading-relaxed">عاملات محترفات ومدربات لاستقبال وخدمة ضيوفكم بأعلى مستوى من الاحترافية والأناقة</p>
+                    <ul class="text-gray-700 space-y-2">
+                        <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> استقبال الضيوف</li>
+                        <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> تنظيم الجلوس</li>
+                        <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> خدمة راقية</li>
+                    </ul>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card bg-white rounded-xl shadow-lg p-8 border border-gray-100">
+                    <div class="text-center mb-6">
+                        <div class="text-6xl mb-4">☕</div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">خدمة القهوة والشاي</h3>
+                    </div>
+                    <p class="text-gray-600 mb-6 leading-relaxed">تحضير وتقديم أفضل أنواع القهوة والشاي العربي والعالمي بطريقة احترافية</p>
+                    <ul class="text-gray-700 space-y-2">
+                        <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> قهوة عربية أصيلة</li>
+                        <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> شاي بأنواعه</li>
+                        <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> تقديم راقي</li>
+                    </ul>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card bg-white rounded-xl shadow-lg p-8 border border-gray-100">
+                    <div class="text-center mb-6">
+                        <div class="text-6xl mb-4">🥤</div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">جميع أنواع العصائر</h3>
+                    </div>
+                    <p class="text-gray-600 mb-6 leading-relaxed">عصائر طازجة ومنعشة من أجود الفواكه، محضرة بعناية فائقة لإرضاء جميع الأذواق</p>
+                    <ul class="text-gray-700 space-y-2">
+                        <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> عصائر طبيعية</li>
+                        <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> مشروبات باردة</li>
+                        <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> تشكيلة متنوعة</li>
+                    </ul>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card bg-white rounded-xl shadow-lg p-8 border border-gray-100">
+                    <div class="text-center mb-6">
+                        <div class="text-6xl mb-4">🏛️</div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">تجهيز القاعات</h3>
+                    </div>
+                    <p class="text-gray-600 mb-6 leading-relaxed">تنسيق وتجهيز القاعات بأحدث الديكورات والإضاءة المناسبة لنوع المناسبة</p>
+                    <ul class="text-gray-700 space-y-2">
+                        <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> تنسيق الديكور</li>
+                        <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> إضاءة مميزة</li>
+                        <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> ترتيب الطاولات</li>
+                    </ul>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="service-card bg-white rounded-xl shadow-lg p-8 border border-gray-100">
+                    <div class="text-center mb-6">
+                        <div class="text-6xl mb-4">🎉</div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">تنظيم المناسبات</h3>
+                    </div>
+                    <p class="text-gray-600 mb-6 leading-relaxed">تخطيط وتنظيم شامل لجميع أنواع المناسبات من الأعراس إلى المؤتمرات</p>
+                    <ul class="text-gray-700 space-y-2">
+                        <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> تخطيط شامل</li>
+                        <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> إدارة الفعاليات</li>
+                        <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> متابعة دقيقة</li>
+                    </ul>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="service-card bg-white rounded-xl shadow-lg p-8 border border-gray-100">
+                    <div class="text-center mb-6">
+                        <div class="text-6xl mb-4">🍽️</div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">خدمة الطعام</h3>
+                    </div>
+                    <p class="text-gray-600 mb-6 leading-relaxed">تقديم وجبات شهية ومتنوعة مع خدمة احترافية تليق بمستوى مناسبتكم</p>
+                    <ul class="text-gray-700 space-y-2">
+                        <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> أطباق متنوعة</li>
+                        <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> تقديم أنيق</li>
+                        <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> جودة عالية</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Home Services Section -->
+    <section class="py-20 bg-gradient-to-br from-blue-50 to-indigo-100">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">خدمات المنازل</h2>
+                <p class="text-xl text-gray-600">خدمات منزلية متكاملة بأيدي عاملات محترفات ومدربات</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Home Service 1 -->
+                <div class="service-card bg-white rounded-xl shadow-lg p-8 border border-gray-100">
+                    <div class="text-center mb-6">
+                        <div class="text-6xl mb-4">🧹</div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">تنظيف المنازل</h3>
+                    </div>
+                    <p class="text-gray-600 mb-6 leading-relaxed">خدمة تنظيف شاملة للمنازل والشقق بأحدث المعدات ومواد التنظيف الآمنة</p>
+                    <ul class="text-gray-700 space-y-2">
+                        <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> تنظيف عام شامل</li>
+                        <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> تنظيف الحمامات</li>
+                        <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> تنظيف المطابخ</li>
+                    </ul>
+                </div>
+
+                <!-- Home Service 2 -->
+                <div class="service-card bg-white rounded-xl shadow-lg p-8 border border-gray-100">
+                    <div class="text-center mb-6">
+                        <div class="text-6xl mb-4">👶</div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">رعاية الأطفال</h3>
+                    </div>
+                    <p class="text-gray-600 mb-6 leading-relaxed">مربيات مؤهلات ومدربات لرعاية أطفالكم بأمان ومحبة في منازلكم</p>
+                    <ul class="text-gray-700 space-y-2">
+                        <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> رعاية آمنة</li>
+                        <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> أنشطة تعليمية</li>
+                        <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> مربيات مؤهلات</li>
+                    </ul>
+                </div>
+
+                <!-- Home Service 3 -->
+                <div class="service-card bg-white rounded-xl shadow-lg p-8 border border-gray-100">
+                    <div class="text-center mb-6">
+                        <div class="text-6xl mb-4">👵</div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">رعاية كبار السن</h3>
+                    </div>
+                    <p class="text-gray-600 mb-6 leading-relaxed">خدمة رعاية متخصصة لكبار السن مع الاهتمام بجميع احتياجاتهم الصحية والنفسية</p>
+                    <ul class="text-gray-700 space-y-2">
+                        <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> رعاية طبية</li>
+                        <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> مرافقة ودعم</li>
+                        <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> عناية شخصية</li>
+                    </ul>
+                </div>
+
+                <!-- Home Service 4 -->
+                <div class="service-card bg-white rounded-xl shadow-lg p-8 border border-gray-100">
+                    <div class="text-center mb-6">
+                        <div class="text-6xl mb-4">🍳</div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">الطبخ المنزلي</h3>
+                    </div>
+                    <p class="text-gray-600 mb-6 leading-relaxed">طباخات ماهرات لتحضير أشهى الأطباق المحلية والعالمية في منزلكم</p>
+                    <ul class="text-gray-700 space-y-2">
+                        <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> أطباق متنوعة</li>
+                        <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> طبخ صحي</li>
+                        <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> وجبات يومية</li>
+                    </ul>
+                </div>
+
+                <!-- Home Service 5 -->
+                <div class="service-card bg-white rounded-xl shadow-lg p-8 border border-gray-100">
+                    <div class="text-center mb-6">
+                        <div class="text-6xl mb-4">👗</div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">غسيل وكي الملابس</h3>
+                    </div>
+                    <p class="text-gray-600 mb-6 leading-relaxed">خدمة غسيل وكي احترافية للملابس مع العناية الفائقة بجميع أنواع الأقمشة</p>
+                    <ul class="text-gray-700 space-y-2">
+                        <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> غسيل متخصص</li>
+                        <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> كي احترافي</li>
+                        <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> عناية بالأقمشة</li>
+                    </ul>
+                </div>
+
+                <!-- Home Service 6 -->
+                <div class="service-card bg-white rounded-xl shadow-lg p-8 border border-gray-100">
+                    <div class="text-center mb-6">
+                        <div class="text-6xl mb-4">🏠</div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">إدارة المنزل</h3>
+                    </div>
+                    <p class="text-gray-600 mb-6 leading-relaxed">خدمة إدارة شاملة للمنزل تشمل التنظيم والإشراف على جميع الأعمال المنزلية</p>
+                    <ul class="text-gray-700 space-y-2">
+                        <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> تنظيم المنزل</li>
+                        <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> إشراف عام</li>
+                        <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> إدارة متكاملة</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Home Services Features -->
+            <div class="mt-16 bg-white rounded-2xl shadow-lg p-8">
+                <h3 class="text-3xl font-bold text-center text-gray-800 mb-8">مميزات خدماتنا المنزلية</h3>
+                <div class="grid md:grid-cols-4 gap-6">
+                    <div class="text-center">
+                        <div class="text-4xl mb-3">🛡️</div>
+                        <h4 class="font-bold text-gray-800 mb-2">أمان وثقة</h4>
+                        <p class="text-gray-600 text-sm">عاملات موثوقات ومؤمن عليهن</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl mb-3">⏰</div>
+                        <h4 class="font-bold text-gray-800 mb-2">مرونة في المواعيد</h4>
+                        <p class="text-gray-600 text-sm">خدمة حسب الطلب والمواعيد المناسبة</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl mb-3">💎</div>
+                        <h4 class="font-bold text-gray-800 mb-2">جودة عالية</h4>
+                        <p class="text-gray-600 text-sm">معايير عالية في تقديم الخدمة</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl mb-3">💰</div>
+                        <h4 class="font-bold text-gray-800 mb-2">أسعار تنافسية</h4>
+                        <p class="text-gray-600 text-sm">أفضل الأسعار مع جودة مضمونة</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 bg-gray-900 text-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">معرض أعمالنا</h2>
+                <p class="text-xl opacity-90">شاهد بعض من أعمالنا المميزة والناجحة</p>
+            </div>
+            
+            <!-- Portfolio Filter -->
+            <div class="flex flex-wrap justify-center mb-12 space-x-reverse space-x-4">
+                <button onclick="filterPortfolio('all')" class="portfolio-filter active bg-yellow-500 text-gray-900 px-6 py-2 rounded-full font-semibold mb-2 transition duration-300 hover:bg-yellow-400">
+                     الأعمال
+                </button>
+                <!-- <button onclick="filterPortfolio('events')" class="portfolio-filter bg-gray-700 text-white px-6 py-2 rounded-full font-semibold mb-2 transition duration-300 hover:bg-gray-600">
+                    المناسبات
+                </button>
+                <button onclick="filterPortfolio('home')" class="portfolio-filter bg-gray-700 text-white px-6 py-2 rounded-full font-semibold mb-2 transition duration-300 hover:bg-gray-600">
+                    الخدمات المنزلية
+                </button> -->
+            </div>
+            
+            <!-- Portfolio Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Portfolio Item 1 -->
+                <div class="portfolio-item events bg-gray-800 rounded-xl overflow-hidden shadow-lg transform transition duration-300 hover:scale-105">
+                    <div class="h-48 bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center text-6xl">
+                        <video src="vidio/VID-20250827-WA0005.mp4" controls></video>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">حفل زفاف راقي</h3>
+                        <p class="text-gray-400 mb-4">تنظيم حفل زفاف لـ 300 ضيف مع خدمة متكاملة</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-yellow-400 font-semibold">جدة</span>
+                            <span class="text-sm text-gray-500">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 2 -->
+                <!-- <div class="portfolio-item events bg-gray-800 rounded-xl overflow-hidden shadow-lg transform transition duration-300 hover:scale-105">
+                    <div class="h-48 bg-gradient-to-br from-blue-500 to-cyan-500 flex items-center justify-center text-6xl">
+                        <video src="vidio/VID-20250827-WA0005.mp4" controls></video>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">مؤتمر شركة</h3>
+                        <p class="text-gray-400 mb-4">تنظيم مؤتمر سنوي لشركة كبرى مع 500 مشارك</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-yellow-400 font-semibold">جدة</span>
+                            <span class="text-sm text-gray-500">2024</span>
+                        </div>
+                    </div> 
+                </div> -->
+
+                <!-- Portfolio Item 3 -->
+                <div class="portfolio-item home bg-gray-800 rounded-xl overflow-hidden shadow-lg transform transition duration-300 hover:scale-105">
+                    <div class="h-48 bg-gradient-to-br from-green-500 to-teal-500 flex items-center justify-center text-6xl">
+                        <video src="vidio/VID-20250827-WA0007.mp4" controls></video>
+                    </div>
+                    <!-- <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">خدمة منزلية شاملة</h3>
+                        <p class="text-gray-400 mb-4">تنظيف وإدارة منزل فاخر لمدة 6 أشهر</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-yellow-400 font-semibold">الرياض</span>
+                            <span class="text-sm text-gray-500">2024</span>
+                        </div>
+                    </div> -->
+                </div>
+
+                <!-- Portfolio Item 4 -->
+                <div class="portfolio-item events bg-gray-800 rounded-xl overflow-hidden shadow-lg transform transition duration-300 hover:scale-105">
+                    <div class="h-48 bg-gradient-to-br from-orange-500 to-red-500 flex items-center justify-center text-6xl">
+                        <video src="vidio/VID-20250827-WA0008.mp4" controls></video>
+                    </div>
+                    <!-- <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">حفل عيد ميلاد</h3>
+                        <p class="text-gray-400 mb-4">تنظيم حفل عيد ميلاد مميز لـ 100 ضيف</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-yellow-400 font-semibold">الدمام</span>
+                            <span class="text-sm text-gray-500">2024</span>
+                        </div>
+                    </div> -->
+                </div>
+
+                <!-- Portfolio Item 5 -->
+                <div class="portfolio-item home bg-gray-800 rounded-xl overflow-hidden shadow-lg transform transition duration-300 hover:scale-105">
+                    <div class="h-48 bg-gradient-to-br from-indigo-500 to-purple-500 flex items-center justify-center text-6xl">
+                        <video src="vidio/VID-20250827-WA0009.mp4"></video>
+                    </div>
+                    <!-- <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">رعاية أطفال</h3>
+                        <p class="text-gray-400 mb-4">رعاية يومية لطفلين لمدة سنة كاملة</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-yellow-400 font-semibold">الرياض</span>
+                            <span class="text-sm text-gray-500">2023-2024</span>
+                        </div>
+                    </div> -->
+                </div>
+
+                <!-- Portfolio Item 6 -->
+                <div class="portfolio-item events bg-gray-800 rounded-xl overflow-hidden shadow-lg transform transition duration-300 hover:scale-105">
+                    <div class="h-48 bg-gradient-to-br from-pink-500 to-rose-500 flex items-center justify-center text-6xl">
+                        <video src="vidio/VID-20250827-WA0010.mp4"></video>
+                    </div>
+                    <!-- <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">حفل خطوبة</h3>
+                        <p class="text-gray-400 mb-4">تنظيم حفل خطوبة أنيق لـ 150 ضيف</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-yellow-400 font-semibold">مكة</span>
+                            <span class="text-sm text-gray-500">2024</span>
+                        </div> -->
+                    </div>
+                </div>
+            </div>
+      >
+
+            <!-- Portfolio Stats -->
+            <div class="mt-16 grid md:grid-cols-4 gap-8 text-center">
+                <div class="bg-gray-800 rounded-xl p-6">
+                    <div class="text-4xl font-bold text-yellow-400 mb-2">500+</div>
+                    <div class="text-gray-400">مناسبة ناجحة</div>
+                </div>
+                <div class="bg-gray-800 rounded-xl p-6">
+                    <div class="text-4xl font-bold text-yellow-400 mb-2">1000+</div>
+                    <div class="text-gray-400">عميل راضي</div>
+                </div>
+                <div class="bg-gray-800 rounded-xl p-6">
+                    <div class="text-4xl font-bold text-yellow-400 mb-2">50+</div>
+                    <div class="text-gray-400">عاملة محترفة</div>
+                </div>
+                <div class="bg-gray-800 rounded-xl p-6">
+                    <div class="text-4xl font-bold text-yellow-400 mb-2">10+</div>
+                    <div class="text-gray-400">سنوات خبرة</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold text-gray-800 mb-6">من نحن</h2>
+                    <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                        نحن فريق متخصص في تقديم خدمات المناسبات والقاعات بأعلى مستوى من الجودة والاحترافية. 
+                        نفخر بخبرتنا الطويلة في هذا المجال وحرصنا على إسعاد عملائنا في جميع مناسباتهم المميزة.
+                    </p>
+                    <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                        فريقنا من العاملات المدربات والمحترفات يضمن لكم خدمة متميزة تليق بأهمية مناسبتكم، 
+                        مع الحرص على أدق التفاصيل لضمان نجاح الفعالية.
+                    </p>
+                    <div class="flex space-x-reverse space-x-8">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-purple-600">500+</div>
+                            <div class="text-gray-600">مناسبة ناجحة</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-purple-600">10+</div>
+                            <div class="text-gray-600">سنوات خبرة</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-purple-600">100%</div>
+                            <div class="text-gray-600">رضا العملاء</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <div class="bg-gradient-to-br from-purple-400 to-purple-600 rounded-full w-80 h-80 mx-auto flex items-center justify-center text-white text-8xl">
+                        🎊
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 gradient-bg text-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold mb-4">تواصل معنا</h2>
+                <p class="text-xl opacity-90">نحن هنا لخدمتكم وتحقيق أحلامكم في مناسباتكم المميزة</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-2xl font-bold mb-6">معلومات التواصل</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <div class="text-2xl ml-4">📱</div>
+                            <div>
+                                <div class="font-semibold">الهاتف</div>
+                                <div class="opacity-90">0508556760-0507075332</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="text-2xl ml-4">📧</div>
+                            <div>
+                                <div class="font-semibold">البريد الإلكتروني</div>
+                                <div class="opacity-90">halmnshahy@gmil.com</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="text-2xl ml-4">📍</div>
+                            <div>
+                                <div class="font-semibold">العنوان</div>
+                                <div class="opacity-90">جدة. المملكة العربية السعودية</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="text-2xl ml-4">🕐</div>
+                            <div>
+                                <div class="font-semibold">ساعات العمل</div>
+                                <div class="opacity-90">24/7 - متاحون في جميع الأوقات</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white bg-opacity-10 rounded-xl p-8 backdrop-blur-sm">
+                    <h3 class="text-2xl font-bold mb-6">احجز استشارة مجانية</h3>
+                    <form class="space-y-4" onsubmit="handleFormSubmit(event)">
+                        <div>
+                            <input type="text" placeholder="الاسم الكامل" required 
+                                   class="w-full px-4 py-3 rounded-lg bg-white bg-opacity-20 border border-white border-opacity-30 text-white placeholder-white placeholder-opacity-70 focus:outline-none focus:ring-2 focus:ring-yellow-400">
+                        </div>
+                        <div>
+                            <input type="tel" placeholder="رقم الهاتف" required 
+                                   class="w-full px-4 py-3 rounded-lg bg-white bg-opacity-20 border border-white border-opacity-30 text-white placeholder-white placeholder-opacity-70 focus:outline-none focus:ring-2 focus:ring-yellow-400">
+                        </div>
+                        <div>
+                            <select required class="w-full px-4 py-3 rounded-lg bg-white bg-opacity-20 border border-white border-opacity-30 text-white focus:outline-none focus:ring-2 focus:ring-yellow-400">
+                                <option value="" class="text-gray-800">نوع المناسبة</option>
+                                <option value="wedding" class="text-gray-800">حفل زفاف</option>
+                                <option value="conference" class="text-gray-800">مؤتمر</option>
+                                <option value="birthday" class="text-gray-800">عيد ميلاد</option>
+                                <option value="corporate" class="text-gray-800">فعالية شركات</option>
+                                <option value="other" class="text-gray-800">أخرى</option>
+                            </select>
+                        </div>
+                        <div>
+                            <textarea placeholder="تفاصيل المناسبة" rows="4" 
+                                      class="w-full px-4 py-3 rounded-lg bg-white bg-opacity-20 border border-white border-opacity-30 text-white placeholder-white placeholder-opacity-70 focus:outline-none focus:ring-2 focus:ring-yellow-400 resize-none"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-yellow-500 hover:bg-yellow-600 text-gray-900 font-bold py-3 px-6 rounded-lg transition duration-300 transform hover:scale-105">
+                            إرسال الطلب
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">🏛️ خدمات المناسبات والمنازل</h3>
+                    <p class="text-gray-400 leading-relaxed">
+                        نحن متخصصون في تقديم أفضل خدمات المناسبات والقاعات والخدمات المنزلية مع فريق محترف من العاملات المدربات.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">خدماتنا</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>خدمة الضيوف</li>
+                        <li>القهوة والشاي</li>
+                        <li>العصائر الطازجة</li>
+                        <li>تجهيز القاعات</li>
+                        <li>تنظيف المنازل</li>
+                        <li>رعاية الأطفال</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">تابعونا</h4>
+                    <div class="flex space-x-reverse space-x-4">
+                        <a href="#" class="text-2xl hover:text-yellow-400 transition duration-300">📘</a>
+                        <a href="#" class="text-2xl hover:text-yellow-400 transition duration-300">📷</a>
+                        <a href="#" class="text-2xl hover:text-yellow-400 transition duration-300">🐦</a>
+                        <a href="#" class="text-2xl hover:text-yellow-400 transition duration-300">📱</a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 خدمات المناسبات والمنازل. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function scrollToServices() {
+            document.getElementById('services').scrollIntoView({ 
+                behavior: 'smooth' 
+            });
+        }
+
+        function scrollToContact() {
+            document.getElementById('contact').scrollIntoView({ 
+                behavior: 'smooth' 
+            });
+        }
+
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            
+            // Show success message
+            const form = event.target;
+            const formData = new FormData(form);
+            
+            // Create success message
+            const successDiv = document.createElement('div');
+            successDiv.className = 'fixed top-4 right-4 bg-green-500 text-white px-6 py-4 rounded-lg shadow-lg z-50';
+            successDiv.innerHTML = `
+                <div class="flex items-center">
+                    <span class="text-2xl ml-2">✅</span>
+                    <div>
+                        <div class="font-bold">تم إرسال طلبكم بنجاح!</div>
+                        <div class="text-sm opacity-90">سنتواصل معكم قريباً</div>
+                    </div>
+                </div>
+            `;
+            
+            document.body.appendChild(successDiv);
+            
+            // Reset form
+            form.reset();
+            
+            // Remove success message after 5 seconds
+            setTimeout(() => {
+                successDiv.remove();
+            }, 5000);
+        }
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add scroll effect to header
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.classList.add('shadow-xl');
+            } else {
+                header.classList.remove('shadow-xl');
+            }
+        });
+
+        // Portfolio filter functionality
+        function filterPortfolio(category) {
+            const items = document.querySelectorAll('.portfolio-item');
+            const filters = document.querySelectorAll('.portfolio-filter');
+            
+            // Update active filter button
+            filters.forEach(filter => {
+                filter.classList.remove('active', 'bg-yellow-500', 'text-gray-900');
+                filter.classList.add('bg-gray-700', 'text-white');
+            });
+            
+            event.target.classList.add('active', 'bg-yellow-500', 'text-gray-900');
+            event.target.classList.remove('bg-gray-700', 'text-white');
+            
+            // Filter items
+            items.forEach(item => {
+                if (category === 'all' || item.classList.contains(category)) {
+                    item.style.display = 'block';
+                    item.style.opacity = '0';
+                    setTimeout(() => {
+                        item.style.opacity = '1';
+                    }, 100);
+                } else {
+                    item.style.opacity = '0';
+                    setTimeout(() => {
+                        item.style.display = 'none';
+                    }, 300);
+                }
+            });
+        }
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'97434dc631c0810f',t:'MTc1NjA0MzI3MC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
